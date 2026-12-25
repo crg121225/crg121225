@@ -5,9 +5,9 @@ Software Development student at **Ivy Tech Community College** (AAS, online), ba
 **What I work with:** HTML · CSS · JavaScript · TypeScript · React / Next.js · Tailwind CSS · Python · Git
 
 **Featured projects**
-- **Precious Metals Pricing Calculator** ([live demo](https://metals-calc-demo.vercel.app)): a Next.js/TypeScript tool that prices gold, silver and platinum jewelry and silver coins. Built for a local coin shop; the code is private.
+- **Precious Metals Pricing Calculator** ([live demo](https://metals-calc-demo.vercel.app)): a Next.js/TypeScript tool that prices gold, silver and platinum jewelry and silver coins. Built for a local business; the code is private.
 - **[Flashcard Carousel](https://github.com/crg121225/ai-se_project_flashcards)**: a single-page study app with deck browsing and a card carousel
-- **[Portfolio site](https://github.com/crg121225/chelsea-gallagher-portfolio-site)**: my personal landing page, built with Node.js
+- **[Chelsea Gallagher Tech Advisory](https://www.chelseagallaghertech.com)**: my business website, built with HTML, CSS and JavaScript
 
 **Class projects (Ivy Tech)**
 - **[BookSphere Database](https://github.com/crg121225/booksphere-database)**: a normalized Oracle SQL database for a fictional bookstore: 9 tables, constraints, joins, plus JSON and XML inventory (DBMS 110)
